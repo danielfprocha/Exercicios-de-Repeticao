@@ -2,27 +2,6 @@
 
 Coleção de exercícios práticos sobre **estruturas de repetição** em Java, resolvidos com os três tipos de laço: `while`, `do..while` e `for`. Cada exercício trabalha um conceito diferente, como validação de entrada, menus interativos, acumuladores, vetores e sequências numéricas, e há um desafio final que combina laços com condicionais.
 
-## Tecnologias
-
-- **Java 17 ou superior** (o código usa `switch` com múltiplos rótulos e `Random.nextInt(origem, limite)`)
-- `java.util.Scanner` para entrada de dados no terminal
-- `java.util.Random` para números aleatórios
-
-## Estrutura do repositório
-
-Os arquivos seguem o padrão `ExercicioNN<laço>.java`, onde `NN` é o número do exercício e `<laço>` é a estrutura usada.
-
-```
-Exercicios-de-Repeticao/
-├── Exercicio01while.java    ├── Exercicio01for.java    ├── Exercicio01dowhile.java
-├── Exercicio02while.java    ├── Exercicio02for.java    ├── Exercicio02dowhile.java
-├── Exercicio03while.java    ├── Exercicio03for.java    ├── Exercicio03dowhile.java
-├── Exercicio04while.java    ├── Exercicio04for.java    ├── Exercicio04dowhile.java
-├── Desafio.java
-├── LICENSE
-└── README.md
-```
-
 ## Exercícios
 
 ### Laço `while`
